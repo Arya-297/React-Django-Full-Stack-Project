@@ -112,7 +112,9 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
-
+CSRF_TRUSTED_ORIGINS = [
+    "https://react-django-full-stack-project-production.up.railway.app",
+]
 # CORS settings
 CORS_ALLOW_ALL_ORIGINS = True
 CORS_ALLOWS_CREDENTIALS = True
